@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+body{
+    background-color: #1b1b1b;
+}
+
+
+.movie-scroll::-webkit-scrollbar {
+   border-top: 1px dashed #fafafa;
+  border-bottom: 1px solid #fafafa;
+ padding-top: 20px;
+  height: 8px; 
+}
+
+.movie-scroll::-webkit-scrollbar-track {
+  background: #262729;
+}
+
+.movie-scroll::-webkit-scrollbar-thumb {
+  background: #fdc729; 
+  border-radius: 4px;
+}
+
+.movie-scroll::-webkit-scrollbar-thumb:hover {
+  background: #e0b600; 
+}
+
+.bg-img {
+  background-image: url('src/assets/imgi_71_3.png');
+  background-size: cover;
+  background-position: top;
+}
+.bg-card {
+  background-image: url('https://cuecinemas.com/IT-CDN/Themes/CUE/Images/Card.png');
+  background-size: cover;
+  background-position: top;
+}
